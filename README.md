@@ -39,14 +39,14 @@ chmod +x *.sh
 ## 📦 インストールされるもの
 
 ### Node.js環境
-- **NVM** (Node Version Manager) - 複数バージョン管理
+- **NVM** (Node Version Manager) - Node.jsの複数のバージョンを管理
 - **Node.js 22 LTS** - 最新の長期サポート版
 - **npm** - パッケージマネージャー（最新版）
 
 ### 開発ツール
 - **TypeScript** - 型安全なJavaScript
-- **ts-node** - TypeScript直接実行
-- **nodemon** - ファイル変更監視とサーバー再起動
+- **ts-node** - TypeScriptを直接実行
+- **nodemon** - ファイルの変更を監視してサーバーを再起動
 - **ESLint** - コード品質チェック
 - **Prettier** - コードフォーマッター
 - **yarn** - 代替パッケージマネージャー
@@ -60,7 +60,7 @@ chmod +x *.sh
 - `check_environment.sh` - 環境確認スクリプト
 - `cleanup_old_nodejs.sh` - 古い環境のクリーンアップ
 - `setup_nodejs.sh` - Node.js環境セットアップ
-- `install_packages.sh` - 開発パッケージインストール
+- `install_packages.sh` - 開発用パッケージのインストール
 
 ## ✅ 特徴
 
@@ -69,14 +69,14 @@ chmod +x *.sh
 - **バックアップ機能** - 既存設定の自動保存
 - **ログ記録** - 詳細な実行ログ
 - **色付き出力** - 視認性の良いメッセージ
-- **権限安全** - sudoを最小限に抑制
+- **安全な権限管理** - sudoの使用を最小限に抑制
 
 ## 🎯 解決する問題
 
-- Node.jsバージョンが古い（v12など）
+- Node.jsのバージョンが古い（v12など）
 - npm の権限エラー
 - @anthropic-ai/claude-code のインストール失敗
-- 開発環境の統一
+- 開発環境の不統一
 
 ## 📝 ライセンス
 
